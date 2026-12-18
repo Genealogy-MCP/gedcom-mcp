@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Point the CI include at `genealogy-mcp/ci`, the renamed shared template project
+
 ### Removed
 
 - Drop Python 3.10 support (end of life since 2026-10); `requires-python` is now `>=3.11`
