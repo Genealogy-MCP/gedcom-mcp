@@ -1,10 +1,11 @@
 include:
-  - project: genealogy-mcp/ci-templates
+  - project: genealogy-mcp/ci
     ref: main
     file: /pipelines/default.yml
 
 variables:
   YAMLLINT_EXCLUDE: ".github"
+  PYTHON_MIN_VERSION: "3.11"
 
 # GitLab's dependency_scanning template placeholder fails when no
 # language-specific analyzer child job overrides it. Python repos
