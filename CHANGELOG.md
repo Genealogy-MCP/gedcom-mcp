@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- Drop Python 3.10 support (end of life since 2026-10); `requires-python` is now `>=3.11`
+
+### Security
+
+- Upgrade locked dependencies with fixable advisories (anyio, certifi, cryptography, filelock, idna, mcp, msgpack, pip, pydantic-settings, pyjwt, pytest, python-multipart, starlette, urllib3, virtualenv)
+- Cap `mcp` at `>=1.30.0,<2`; filelock has no fixed release for Python 3.10, which forced the floor change
+
 ## [3.0.1] - 2026-05-25
 
 ### Changed

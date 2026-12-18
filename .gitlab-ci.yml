@@ -5,6 +5,7 @@ include:
 
 variables:
   YAMLLINT_EXCLUDE: ".github"
+  PYTHON_MIN_VERSION: "3.11"
 
 # GitLab's dependency_scanning template placeholder fails when no
 # language-specific analyzer child job overrides it. Python repos
